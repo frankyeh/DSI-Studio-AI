@@ -118,8 +118,8 @@ tract open or save, atlas overlap statistics, template masks, and the `vol` metr
 window it never blocks: the first such step starts it in the background and returns at once with
 `normalization started in the background; try again when it finishes` (a user who clicks a button or
 menu item sees this as a message, before any file dialog), later ones return `normalization is running in the background (step N of 4) ...`,
-and the window title shows `- normalization N/4` until it ends (`- normalization failed: <reason>`
-on failure). A QSDR FIB needs none, and the mapping is saved beside the FIB, so it runs once per FIB.
+and the window status bar shows `normalization N/4 <stage>` with the latest registration step until
+it ends (`normalization failed: <reason>` on failure). A QSDR FIB needs none, and the mapping is saved beside the FIB, so it runs once per FIB.
 
 Start it early: right after opening a native-space FIB that the task will use with atlases,
 AutoTrack, or surfaces, run `prepare_mapping` (tell the user it takes about a minute; in a tutorial

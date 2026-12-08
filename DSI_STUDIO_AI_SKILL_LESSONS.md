@@ -38,8 +38,8 @@ action, one explanation, and one check:
 - When a lesson will need the template mapping (the atlas button, AutoTrack, a brain surface, an MNI
   slice), run `prepare_mapping check` right after the FIB opens. If `needed`, ask, e.g. `ask_user
   "The next step lines this brain up with the template, about a minute the first time. Proceed?" Yes
-  "Not now"`, and on Yes run `prepare_mapping`: it runs in the background (the window title shows
-  `- normalization N/4`), so keep teaching. Before the step that needs it, poll `prepare_mapping
+  "Not now"`, and on Yes run `prepare_mapping`: it runs in the background (the window status bar shows
+  `normalization N/4 <stage>`), so keep teaching. Before the step that needs it, poll `prepare_mapping
   check` until `ready` (`DSI_STUDIO_AI_COMMAND_EXAMPLES_TRACT.md`).
 - The atlas list (`addRegionFromAtlas`) is a modeless window that stays open, so tutor commands keep
   working; its controls cannot be highlighted, so describe them by label (atlas drop-down, region
